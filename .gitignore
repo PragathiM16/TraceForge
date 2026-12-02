@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+.pytest_cache/
+.hypothesis/
+.bandit/
+backend/generated_changes/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+*.local
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store/
+Thumbs.db
+
+# Build and temp
+*.log
+tmp/
